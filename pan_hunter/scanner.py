@@ -1,5 +1,7 @@
+from __future__ import annotations
+
 from pathlib import Path
-from typing import Iterator
+from typing import Iterator, Optional
 
 from .detector import Detection, detect_in_line, luhn_check, mask_pan
 
@@ -22,7 +24,7 @@ def should_scan(path: Path) -> bool:
     return path.suffix.lower() in ALLOWED_EXTENSIONS
 
 
-def _read_lines(file_path: Path) -> list[str] | None:
+def _read_lines(file_path: Path) -> Optional[list[str]]:
     """Return lines from *file_path* trying UTF-8 then latin-1; None on failure."""
     for encoding in ("utf-8", "latin-1"):
         try:
