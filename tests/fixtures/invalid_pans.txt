@@ -1,0 +1,12 @@
+Sample file containing PAN-shaped numbers that FAIL Luhn validation.
+
+Visa shape (bad Luhn):        4111111111111112
+Mastercard shape (bad Luhn):  5105105105105101
+Amex shape (bad Luhn):        371449635398432
+Discover shape (bad Luhn):    6011111111111118
+
+Clearly non-card long numbers: 1234567890123456
+Another random sequence:       9999999999999999
+Phone number lookalike:        16005551234567
+
+Short sequences ignored: 411111 41111111

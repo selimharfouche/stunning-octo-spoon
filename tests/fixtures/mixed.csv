@@ -1,0 +1,9 @@
+transaction_id,customer_name,card_number,amount,status
+TXN001,Alice Smith,4111111111111111,150.00,approved
+TXN002,Bob Jones,5105105105105100,89.99,approved
+TXN003,Carol White,4111111111111112,42.00,declined
+TXN004,Dave Brown,378282246310005,299.50,approved
+TXN005,Eve Davis,6011111111111117,19.99,approved
+TXN006,Frank Miller,9999999999999999,0.01,declined
+TXN007,Grace Wilson,3566002020360505,500.00,approved
+TXN008,Hank Moore,4222222222222,75.00,approved
